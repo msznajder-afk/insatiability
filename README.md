@@ -1,0 +1,30 @@
+# Insatiability: Tales of the Silk Road
+
+Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 MB fast). Działa też na PC w emulatorze WinUAE.
+
+*Gildii Nienasycenie z serwera Eldorado.*
+
+![Ekran tytułowy](obrazki/tytul.png)
+
+## Pobieranie
+
+Pliki są w zakładce [Releases](../../releases/latest):
+
+- **Insatiability-gra.zip** (229 MB): pełna wersja z muzyką 44 ludów
+- **Insatiability-gra-mala.zip** (24 MB): ta sama gra bez utworów ludów
+
+## Jak uruchomić na Windowsie
+
+Potrzebujesz [WinUAE](https://www.winuae.net) oraz własnego pliku Kickstart 3.1 albo 3.2 do A1200. Kickstart jest objęty prawem autorskim, więc nie ma go w paczce.
+
+1. Rozpakuj zip i kliknij dwa razy `INSTALUJ.bat`.
+2. Gdy zapyta o ROM, przeciągnij plik Kickstartu na okno i naciśnij Enter.
+3. Uruchom grę ikoną z pulpitu.
+
+Instrukcja dla prawdziwej Amigi i opis sterowania są w paczce (`INSTRUKCJA.txt`). W grze menu jest pod Esc.
+
+To wersja próbna. Była testowana w emulatorze Amiberry, a w WinUAE i na prawdziwej A1200 jeszcze nie.
+
+![Krypta](obrazki/krypta.png)
+![Podziemia](obrazki/podziemia.png)
+![Mapa świata](obrazki/mapa.png)
