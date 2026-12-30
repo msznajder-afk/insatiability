@@ -10,8 +10,8 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (229 MB): pełna wersja z muzyką 44 ludów
-- **Insatiability-gra-mala.zip** (24 MB): ta sama gra bez utworów ludów
+- **Insatiability-gra.zip** (297 MB): pełna wersja z muzyką 44 ludów i 120 utworami chillout
+- **Insatiability-gra-mala.zip** (25 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
 
