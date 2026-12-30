@@ -21,9 +21,11 @@ Potrzebujesz [WinUAE](https://www.winuae.net) oraz własnego pliku Kickstart 3.1
 2. Gdy zapyta o ROM, przeciągnij plik Kickstartu na okno i naciśnij Enter.
 3. Uruchom grę ikoną z pulpitu.
 
-Instrukcja dla prawdziwej Amigi i opis sterowania są w paczce (`INSTRUKCJA.txt`). W grze menu jest pod Esc.
+Masz starszą wersję? Uruchom nowy `INSTALUJ.bat` w to samo miejsce, a zapisy zostaną.
 
-To wersja próbna. Była testowana w emulatorze Amiberry, a w WinUAE i na prawdziwej A1200 jeszcze nie.
+Instrukcja dla prawdziwej Amigi i opis sterowania są w paczce (`INSTRUKCJA.txt`). Nowej postaci gra sama proponuje samouczek. Menu jest pod Esc.
+
+To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie była jeszcze sprawdzana.
 
 ![Krypta](obrazki/krypta.png)
 ![Podziemia](obrazki/podziemia.png)
