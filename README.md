@@ -10,8 +10,8 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (297 MB): pełna wersja z muzyką 44 ludów i 120 utworami chillout
-- **Insatiability-gra-mala.zip** (25 MB): ta sama gra bez tych utworów, grają same pętle krain
+- **Insatiability-gra.zip** (299 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra-mala.zip** (20 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
 
@@ -23,10 +23,14 @@ Potrzebujesz [WinUAE](https://www.winuae.net) oraz własnego pliku Kickstart 3.1
 
 Masz starszą wersję? Uruchom nowy `INSTALUJ.bat` w to samo miejsce, a zapisy zostaną.
 
+Widzisz tylko napis `1>`? Wpisz `Insatiability` i naciśnij Enter. Jeśli Amiga nie zna polecenia, w ustawieniach dysku (Path) wskaż sam katalog `Gra`.
+
 Instrukcja dla prawdziwej Amigi i opis sterowania są w paczce (`INSTRUKCJA.txt`). Nowej postaci gra sama proponuje samouczek. Menu jest pod Esc.
 
 To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie była jeszcze sprawdzana.
 
 ![Krypta](obrazki/krypta.png)
+![Sarkofag i jego lokator](obrazki/sarkofag.png)
+![Biblioteczka ze zwojami](obrazki/biblioteczka.png)
 ![Podziemia](obrazki/podziemia.png)
 ![Mapa świata](obrazki/mapa.png)
