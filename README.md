@@ -1,5 +1,20 @@
 # Insatiability: Tales of the Silk Road
 
+# WYMAGANIA
+
+| | SPRZĘT | JAK DZIAŁA |
+|---|---|---|
+| <h2>MINIMUM</h2> | <h2>A1200, 68020 14 MHz<br>2 MB CHIP + 4 MB FAST<br>DYSK TWARDY</h2> | <h3>RUSZA, ALE WOLNO</h3> ok. 9–15 kl./s w ruchu, pamięć na styk |
+| <h2>ROZSĄDNIE</h2> | <h2>A1200, 68030 28 MHz<br>2 MB CHIP + 8 MB FAST<br>DYSK TWARDY</h2> | <h3>PŁYNNIE</h3> 21–25 kl./s z PASKIEM NA DOLE |
+| <h2>ZALECANE</h2> | <h2>A1200, 68030 50 MHz<br>2 MB CHIP + 8 MB FAST<br>DYSK TWARDY</h2> | <h3>PEŁNA PRĘDKOŚĆ</h3> ok. 25 kl./s ze wszystkimi efektami |
+
+- **Goła A1200 bez karty z pamięcią fast nie wystarczy.**
+- Kickstart 3.1 albo 3.2. Na dysku ponad 300 MB na pełną wersję, a na małą kilkadziesiąt.
+- **Gra sama sprawdza szybkość Amigi** przy pierwszym uruchomieniu i dobiera efekty. Później zrobi to przycisk **DOPASUJ DO TEJ AMIGI** (Esc, GRAFIKA).
+- Liczby pochodzą z emulatora i z 8 MB fast. Na prawdziwej A1200 gra nie była jeszcze sprawdzana.
+
+# O GRZE
+
 Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 MB fast). Działa też na PC w emulatorze WinUAE.
 
 *Gildii Nienasycenie z serwera Eldorado.*
@@ -27,7 +42,7 @@ Widzisz tylko napis `1>`? Wpisz `Insatiability` i naciśnij Enter. Jeśli Amiga 
 
 Instrukcja dla prawdziwej Amigi i opis sterowania są w paczce (`INSTRUKCJA.txt`). Nowej postaci gra sama proponuje samouczek. Menu jest pod Esc.
 
-Słabsza Amiga? W menu Esc, GRAFIKA wybierz ZESTAW EFEKTÓW: SZYBKI. Na 68030 50 MHz gra trzyma ok. 25 klatek na sekundę, a na 28 MHz zbliża się do tego po włączeniu opcji PASEK NA DOLE (zmierzone w emulatorze).
+Słabsza Amiga? W menu Esc, GRAFIKA kliknij DOPASUJ DO TEJ AMIGI albo sam wybierz ZESTAW EFEKTÓW: SZYBKI. Na 68030 50 MHz gra trzyma ok. 25 klatek na sekundę, a na 28 MHz zbliża się do tego po włączeniu opcji PASEK NA DOLE (zmierzone w emulatorze).
 
 To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie była jeszcze sprawdzana.
 
