@@ -25,8 +25,8 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (303 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
-- **Insatiability-gra-mala.zip** (24 MB): ta sama gra bez tych utworów, grają same pętle krain
+- **Insatiability-gra.zip** (304 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra-mala.zip** (25 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
 
@@ -75,9 +75,11 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 40 z 40 zestawów przeszło (wersja 0.12).
+- Testy poprawności: 41 z 41 zestawów przeszło (wersja 0.13).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
+![Kanion Szaryn, Delta Nilu i Prastara Puszcza](obrazki/miejsca.png)
+![Skaliste góry](obrazki/gory.png)
 ![Zamek Drakuli: hrabia i ogród z fontanną krwi](obrazki/zamek.png)
 ![Aleja tornad i wyschnięte Morze Aralskie](obrazki/tornado.png)
 ![Mury Samarkandy i Gniezna](obrazki/mury.png)
