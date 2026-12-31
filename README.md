@@ -62,6 +62,8 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 - Testy poprawności: 35 z 35 zestawów przeszło.
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
+![Terakotowa armia w grobowcu cesarza](obrazki/armia.png)
+![Zamarznięty Bajkał i duch jeziora](obrazki/bajkal.png)
 ![Krypta](obrazki/krypta.png)
 ![Sarkofag i jego lokator](obrazki/sarkofag.png)
 ![Biblioteczka ze zwojami](obrazki/biblioteczka.png)
