@@ -27,6 +27,8 @@ Widzisz tylko napis `1>`? Wpisz `Insatiability` i naciśnij Enter. Jeśli Amiga 
 
 Instrukcja dla prawdziwej Amigi i opis sterowania są w paczce (`INSTRUKCJA.txt`). Nowej postaci gra sama proponuje samouczek. Menu jest pod Esc.
 
+Słabsza Amiga? W menu Esc, GRAFIKA wybierz ZESTAW EFEKTÓW: SZYBKI. Na 68030 50 MHz gra trzyma ok. 25 klatek na sekundę, a na 28 MHz zbliża się do tego po włączeniu opcji PASEK NA DOLE (zmierzone w emulatorze).
+
 To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie była jeszcze sprawdzana.
 
 ![Krypta](obrazki/krypta.png)
