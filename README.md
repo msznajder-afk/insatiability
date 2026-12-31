@@ -31,6 +31,22 @@ Słabsza Amiga? W menu Esc, GRAFIKA wybierz ZESTAW EFEKTÓW: SZYBKI. Na 68030 50
 
 To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie była jeszcze sprawdzana.
 
+## Testy
+
+Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
+
+| Procesor | Marsz | Polowanie | Postój | Walka | Walka w lochu | Marsz w lochu |
+|---|---|---|---|---|---|---|
+| 68030 50 MHz | 24,7 | 25,0 | 25,1 | 24,9 | 24,5 | 25,0 |
+| 68030 28 MHz | 18,5 | 19,9 | 24,8 | 22,7 | 22,8 | 18,3 |
+| 68030 28 MHz, PASEK NA DOLE | **23,5** | **24,7** | **25,0** | **23,8** | **23,8** | **21,1** |
+| 68020 14 MHz | 7,4 | 7,9 | 17,8 | 10,4 | 10,9 | 8,0 |
+| 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
+
+- Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
+- Testy poprawności: 35 z 35 zestawów przeszło.
+- Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
+
 ![Krypta](obrazki/krypta.png)
 ![Sarkofag i jego lokator](obrazki/sarkofag.png)
 ![Biblioteczka ze zwojami](obrazki/biblioteczka.png)
