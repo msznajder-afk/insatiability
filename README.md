@@ -47,6 +47,12 @@ Słabsza Amiga? W menu Esc, GRAFIKA kliknij DOPASUJ DO TEJ AMIGI albo sam wybier
 
 To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie była jeszcze sprawdzana.
 
+## Umiejętności
+
+Do wyboru jest 6 drzewek magii i 5 drzewek broni, razem 88 umiejętności. Zaczynasz z jednym drzewkiem magii i jednym broni, a na poziomach 20, 40, 60, 80 i 100 dobierasz po jednym dowolnym. Drzewka łączą się: na przykład miecz bije o 35% mocniej wroga, którego spowolnił lód. Pełny spis z liczbami: **[UMIEJETNOSCI.md](UMIEJETNOSCI.md)**.
+
+![Okno drzewek i wzmocnione ciosy z pomarańczowymi liczbami](obrazki/drzewka.png)
+
 ## Poziomy trudności
 
 Wybierasz przy tworzeniu postaci, zmienisz w każdej chwili w menu Esc.
@@ -76,7 +82,7 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 44 z 44 zestawów przeszły (wersja 0.14).
+- Testy poprawności: 44 z 44 zestawów przeszły (wersja 0.15).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
 ![Nowe miejsca w 0.14: Atlantyda, podziemne jezioro, Sahara, goryli las, krąg druidów, lodowiec w Alpach, Dolina Królów, martwy las](obrazki/nowe-miejsca.png)
