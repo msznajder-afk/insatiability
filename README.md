@@ -46,6 +46,22 @@ Słabsza Amiga? W menu Esc, GRAFIKA kliknij DOPASUJ DO TEJ AMIGI albo sam wybier
 
 To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie była jeszcze sprawdzana.
 
+## Poziomy trudności
+
+Wybierasz przy tworzeniu postaci, zmienisz w każdej chwili w menu Esc.
+
+| Poziom | Awanse | Potwory (życie / obrażenia) |
+|---|---|---|
+| **Zwiedzanie świata** | szybkie | +10% / +16% |
+| **Mizerny** | 2 razy dłuższe | +25% / +40% |
+| **Zahartowany** | prawie 4 razy dłuższe | +50% / +80% |
+| **Wyjadacz** | ponad 5 razy dłuższe | +75% / +120% |
+| **Survival** | 7 razy dłuższe | +100% / +160% |
+
+Liczby dla 28. poziomu postaci. Im trudniej, tym większa premia za pokonanie silniejszych: warto szykować eliksiry, amulety i ulepszony sprzęt.
+
+![Poziom trudności gry](obrazki/trudnosc.png)
+
 ## Testy
 
 Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
@@ -59,7 +75,7 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 35 z 35 zestawów przeszło.
+- Testy poprawności: 40 z 40 zestawów przeszło (wersja 0.12).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
 ![Zamek Drakuli: hrabia i ogród z fontanną krwi](obrazki/zamek.png)
