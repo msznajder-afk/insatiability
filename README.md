@@ -10,8 +10,8 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (299 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
-- **Insatiability-gra-mala.zip** (20 MB): ta sama gra bez tych utworów, grają same pętle krain
+- **Insatiability-gra.zip** (303 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra-mala.zip** (24 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
 
@@ -33,4 +33,6 @@ To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie był
 ![Sarkofag i jego lokator](obrazki/sarkofag.png)
 ![Biblioteczka ze zwojami](obrazki/biblioteczka.png)
 ![Podziemia](obrazki/podziemia.png)
+![Burza piaskowa](obrazki/burza.png)
+![Jubiler: biżuteria z własnych kamieni](obrazki/jubiler.png)
 ![Mapa świata](obrazki/mapa.png)
