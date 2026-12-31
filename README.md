@@ -62,6 +62,9 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 - Testy poprawności: 35 z 35 zestawów przeszło.
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
+![Zamek Drakuli: hrabia i ogród z fontanną krwi](obrazki/zamek.png)
+![Aleja tornad i wyschnięte Morze Aralskie](obrazki/tornado.png)
+![Mury Samarkandy i Gniezna](obrazki/mury.png)
 ![Terakotowa armia w grobowcu cesarza](obrazki/armia.png)
 ![Zamarznięty Bajkał i duch jeziora](obrazki/bajkal.png)
 ![Krypta](obrazki/krypta.png)
