@@ -10,6 +10,7 @@
 
 - **Goła A1200 bez karty z pamięcią fast nie wystarczy.**
 - **Pamięć fast: zalecane 8 MB, minimum 4 MB.** Przy 4 MB świat, zadania i miejsca są te same, tylko obraz bywa skromniejszy.
+- **Start z Workbencha:** przy 8 MB po prostu kliknij ikonę, zostaje ponad 1,5 MB zapasu. Przy 4 MB gra też działa, ale czasem zabraknie jakiegoś obrazka. Żeby oddać jej całą pamięć, przytrzymaj oba przyciski myszy przy włączaniu, wybierz Boot With No Startup-Sequence i wpisz `CD DH0:Insatiability`, a potem `Insatiability` (gdy gra jest w tej szufladzie na DH0).
 - Kickstart 3.1 albo 3.2. Na dysku ponad 300 MB na pełną wersję, a na małą kilkadziesiąt.
 - **Gra sama sprawdza szybkość Amigi** przy pierwszym uruchomieniu i dobiera efekty. Później zrobi to przycisk **DOPASUJ DO TEJ AMIGI** (Esc, GRAFIKA).
 - Liczby pochodzą z emulatora i z 8 MB fast. Na prawdziwej A1200 gra nie była jeszcze sprawdzana.
