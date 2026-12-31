@@ -4,11 +4,12 @@
 
 | | SPRZĘT | JAK DZIAŁA |
 |---|---|---|
-| <h2>MINIMUM</h2> | <h2>A1200, 68020 14 MHz<br>2 MB CHIP + 4 MB FAST<br>DYSK TWARDY</h2> | <h3>RUSZA, ALE WOLNO</h3> ok. 9–15 kl./s w ruchu, pamięć na styk |
+| <h2>MINIMUM</h2> | <h2>A1200, 68020 14 MHz<br>2 MB CHIP + 4 MB FAST<br>DYSK TWARDY</h2> | <h3>RUSZA, ALE WOLNO</h3> ok. 9–15 kl./s w ruchu, część obrazków prostsza |
 | <h2>ROZSĄDNIE</h2> | <h2>A1200, 68030 28 MHz<br>2 MB CHIP + 8 MB FAST<br>DYSK TWARDY</h2> | <h3>PŁYNNIE</h3> 21–25 kl./s z PASKIEM NA DOLE |
 | <h2>ZALECANE</h2> | <h2>A1200, 68030 50 MHz<br>2 MB CHIP + 8 MB FAST<br>DYSK TWARDY</h2> | <h3>PEŁNA PRĘDKOŚĆ</h3> ok. 25 kl./s ze wszystkimi efektami |
 
 - **Goła A1200 bez karty z pamięcią fast nie wystarczy.**
+- **Pamięć fast: zalecane 8 MB, minimum 4 MB.** Przy 4 MB świat, zadania i miejsca są te same, tylko obraz bywa skromniejszy.
 - Kickstart 3.1 albo 3.2. Na dysku ponad 300 MB na pełną wersję, a na małą kilkadziesiąt.
 - **Gra sama sprawdza szybkość Amigi** przy pierwszym uruchomieniu i dobiera efekty. Później zrobi to przycisk **DOPASUJ DO TEJ AMIGI** (Esc, GRAFIKA).
 - Liczby pochodzą z emulatora i z 8 MB fast. Na prawdziwej A1200 gra nie była jeszcze sprawdzana.
@@ -25,7 +26,7 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (304 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra.zip** (305 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
 - **Insatiability-gra-mala.zip** (25 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
@@ -75,9 +76,11 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 41 z 41 zestawów przeszło (wersja 0.13).
+- Testy poprawności: 44 z 44 zestawów przeszły (wersja 0.14).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
+![Nowe miejsca w 0.14: Atlantyda, podziemne jezioro, Sahara, goryli las, krąg druidów, lodowiec w Alpach, Dolina Królów, martwy las](obrazki/nowe-miejsca.png)
+![143 obrazki sprzętu: każdy rodzaj zmienia się co 10 poziomów](obrazki/stopnie.png)
 ![Kanion Szaryn, Delta Nilu i Prastara Puszcza](obrazki/miejsca.png)
 ![Skaliste góry](obrazki/gory.png)
 ![Zamek Drakuli: hrabia i ogród z fontanną krwi](obrazki/zamek.png)
