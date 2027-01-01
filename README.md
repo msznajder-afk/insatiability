@@ -88,9 +88,10 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 44 z 44 zestawów przeszły (wersja 0.16.1).
+- Testy poprawności: 45 z 45 zestawów przeszło (wersja 0.17).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
+![Nowe w 0.17: Barnaba i śmiejące się zioła, Gertruda ćma, wybuchający borowik, ogr Grog, smok w szlafroku i Halina, wrota z zagadką](obrazki/zadania17.png)
 ![Zadania z humorem: druidzi warzą napój mocy, kłótnia kapłanów, rybak Bogdan i złota rybka](obrazki/druidzi.png)
 ![Nowe miejsca w 0.14: Atlantyda, podziemne jezioro, Sahara, goryli las, krąg druidów, lodowiec w Alpach, Dolina Królów, martwy las](obrazki/nowe-miejsca.png)
 ![231 obrazków sprzętu: każdy rodzaj zmienia się co 10 poziomów](obrazki/stopnie.png)
