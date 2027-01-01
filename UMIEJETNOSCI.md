@@ -1,12 +1,12 @@
 # Insatiability: umiejętności
 
-Okno umiejętności: klawisz S. Zakładka MAGIA ma 6 drzewek, BROŃ 5.  
+Okno umiejętności: klawisz S. Zakładka MAGIA ma 7 drzewek, BROŃ 13 na dwóch stronach (DALEJ).  
 Każda klasa może wybrać każde drzewko.  
 
 ## Ile drzewek
 
 Na początku wybierasz jedno drzewko magii i jedno broni.  
-Na poziomach 20, 40, 60, 80 i 100 dochodzi po jednym dowolnym, więc najwyżej masz 7 z 11.  
+Na poziomach 20, 40, 60, 80 i 100 dochodzi po jednym dowolnym, więc najwyżej masz 7 z 20.  
 Każde dodatkowe drzewko daje na start 10 małych punktów.  
 Gdy nie ma wolnego miejsca, możesz zamienić drzewko na inne za 200 + 50 x poziom złota.  
 Zamieniasz to, które widać w okienku pod napisem ZAMIAST. Małe punkty z niego wracają.  
@@ -29,7 +29,7 @@ bije wtedy o 35% mocniej. Bossów nie da się zatrzymać, ale spowolnić i osła
 
 Łączenie: +30% obrażeń, gdy wróg stoi albo jest wolny  
 - Mała kula ognia (poziom 1): pocisk w stronę kursora, 100% obrażeń
-- Podpalenie (poziom 3): trafia wroga przy kursorze, 40% obrażeń, podpala na 4 s
+- Rój ognia (poziom 3): 2-5 kul (więcej z każdym stopniem), każda w innego wroga, 45% obrażeń, podpala na 4 s
 - Ogrzanie (poziom 6): życie wraca przez 10 s
 - Duża kula ognia (poziom 10): pocisk w stronę kursora, 195% obrażeń, podpala na 2 s
 - Tarcza ognia (poziom 15): połowa otrzymywanych obrażeń
@@ -41,14 +41,14 @@ Bierne: Żar (mana wraca szybciej), Mocne poty (mikstury działają mocniej), Se
 ## Lód
 
 Łączenie: +45% obrażeń, gdy wróg stoi albo jest wolny  
-- Sopel (poziom 1): pocisk w stronę kursora, 90% obrażeń, spowalnia na 3 s
+- Kula lodu (poziom 1): pocisk w stronę kursora, 90% obrażeń, spowalnia na 3 s
 - Szron (poziom 3): trafia wroga przy kursorze, 60% obrażeń, zatrzymuje na 3,6 s
 - Lodowa tarcza (poziom 6): połowa otrzymywanych obrażeń
-- Odłamki lodu (poziom 10): kilka pocisków naraz, 80% obrażeń, spowalnia na 3 s
+- Rój lodu (poziom 10): 2-5 kul (więcej z każdym stopniem), każda w innego wroga, 75% obrażeń, spowalnia na 3 s
 - Kryształ many (poziom 15): mana wraca przez 10 s
-- Lodowa włócznia (poziom 20): pocisk w stronę kursora, 310% obrażeń, zatrzymuje na 1,6 s
-- Zamieć (poziom 26): wszyscy wokół Ciebie, 150% obrażeń, zatrzymuje na 2,4 s, spowalnia na 6 s
-- Gradobicie (poziom 32): spada na miejsce kursora, 410% obrażeń, zatrzymuje na 1,6 s, spowalnia na 7 s
+- Duża kula lodu (poziom 20): pocisk w stronę kursora, 265% obrażeń, zatrzymuje na 1,6 s
+- Fala mrozu (poziom 26): wszyscy wokół Ciebie, 150% obrażeń, zatrzymuje na 2,4 s, spowalnia na 6 s
+- Lodowe meteory (poziom 32): spada na miejsce kursora, 410% obrażeń, zatrzymuje na 1,6 s, spowalnia na 7 s
 Bierne: Zimna krew (mniej obrażeń od czarów), Czysty umysł (tańsze czary), Wieczny lód (mocniejsze umiejętności drzewka)  
 
 ## Błyskawice
@@ -57,10 +57,10 @@ Bierne: Zimna krew (mniej obrażeń od czarów), Czysty umysł (tańsze czary), 
 - Iskra (poziom 1): pocisk w stronę kursora, 90% obrażeń
 - Porażenie (poziom 3): trafia wroga przy kursorze, 80% obrażeń, zatrzymuje na 2 s, spowalnia na 3 s
 - Mgnienie (poziom 6): wrogowie Cię nie widzą
-- Piorun (poziom 10): uderza z nieba, 260% obrażeń, zatrzymuje na 0,8 s
+- Piorun (poziom 10): uderza z nieba, a łańcuch skacze z wroga na wroga, 260% obrażeń, zatrzymuje na 0,8 s
 - Rój iskier (poziom 15): kilka pocisków naraz, 80% obrażeń, spowalnia na 1 s
 - Kulowy piorun (poziom 20): pocisk w stronę kursora, 270% obrażeń, zatrzymuje na 0,8 s
-- Łańcuch piorunów (poziom 26): uderza z nieba, 280% obrażeń, zatrzymuje na 0,6 s
+- Łańcuch piorunów (poziom 26): uderza z nieba, a łańcuch skacze z wroga na wroga, 280% obrażeń, zatrzymuje na 0,6 s
 - Burza (poziom 32): wszyscy wokół Ciebie, 325% obrażeń, zatrzymuje na 2 s, spowalnia na 3 s
 Bierne: Ładunek (mana wraca szybciej), Błysk (częstszy krytyk), Przewodnik (tańsze czary)  
 
@@ -102,6 +102,19 @@ Bierne: Gojenie (życie samo wraca), Wielkie serce (więcej życia), Mocne poty 
 - Wybuch etheru (poziom 26): wszyscy wokół Ciebie, 280% obrażeń, spowalnia na 4 s, straszy na 3 s
 - Zauroczenie (poziom 32): spada na miejsce kursora, 155% obrażeń, zatrzymuje na 7 s, osłabia na 8 s
 Bierne: Głód many (trafiony czar oddaje manę), Źródło (mana wraca szybciej), Głębia (więcej many)  
+
+## Powietrze
+
+Łączenie: +35% obrażeń, gdy wróg stoi albo jest wolny albo jest słaby  
+- Podmuch (poziom 1): pocisk w stronę kursora, 95% obrażeń, spowalnia na 1,6 s
+- Wir pyłu (poziom 3): trafia wroga przy kursorze, 75% obrażeń, spowalnia na 3 s, osłabia na 4 s
+- Osłona wiatru (poziom 6): połowa otrzymywanych obrażeń
+- Ostrza wiatru (poziom 10): kilka pocisków naraz, 80% obrażeń, osłabia na 2,4 s
+- Głęboki oddech (poziom 15): mana wraca przez 10 s
+- Wicher (poziom 20): pocisk w stronę kursora, 285% obrażeń, spowalnia na 4 s
+- Tornado (poziom 26): spada na miejsce kursora, 330% obrażeń, zatrzymuje na 1 s, spowalnia na 4 s
+- Huragan (poziom 32): wszyscy wokół Ciebie, 310% obrażeń, spowalnia na 6 s, straszy na 2,4 s
+Bierne: Lekkość (tańsze czary), Prąd wiatru (mniej obrażeń od czarów), Siła wichru (mocniejsze umiejętności drzewka)  
 
 ## Miecz
 
@@ -164,6 +177,110 @@ Bierne: Pewna dłoń (mocniejsze umiejętności drzewka), Sokoli wzrok (częstsz
 - Trójpocisk (poziom 10): kilka pocisków naraz, 105% obrażeń
 - Skupienie (poziom 15): mana wraca przez 10 s
 - Kula mocy (poziom 20): pocisk w stronę kursora, 270% obrażeń
-- Łańcuch mocy (poziom 26): uderza z nieba, 250% obrażeń, spowalnia na 2,4 s
+- Łańcuch mocy (poziom 26): uderza z nieba, a łańcuch skacze z wroga na wroga, 250% obrażeń, spowalnia na 2,4 s
 - Wybuch mocy (poziom 32): wszyscy wokół Ciebie, 355% obrażeń, zatrzymuje na 1,2 s
-Bierne: Przepływ (mocniejsze umiejętności drzewka), Oszczędność (tańsze czary), Źródło (mana wraca szybciej)
+Bierne: Przepływ (mocniejsze umiejętności drzewka), Oszczędność (tańsze czary), Źródło (mana wraca szybciej)  
+
+## Włócznia
+
+Łączenie: +35% obrażeń, gdy wróg stoi albo jest wolny  
+- Pchnięcie włócznią (poziom 1): mocny cios z bliska, 138% obrażeń
+- Zatrzymanie (poziom 3): mocny cios z bliska, 95% obrażeń, zatrzymuje na 1,6 s
+- Zasłona grotu (poziom 6): połowa otrzymywanych obrażeń
+- Przebicie szyku (poziom 10): wszyscy przed Tobą, 175% obrażeń
+- Krzyk hoplity (poziom 15): wszystkie obrażenia +25%, straszy na 3 s
+- Skok z tyczką (poziom 20): skok do kursora i cios wokół, 270% obrażeń
+- Krąg grotów (poziom 26): wszyscy wokół Ciebie, 268% obrażeń
+- Las włóczni (poziom 32): pociski we wszystkie strony, 320% obrażeń, spowalnia na 3 s
+Bierne: Wprawa (mocniejsze umiejętności drzewka), Mur tarcz (mniej obrażeń od broni), Długi zasięg (częstszy krytyk)  
+
+## Kusza
+
+Łączenie: +20% obrażeń, gdy wróg stoi albo jest słaby  
+- Bełt (poziom 1): pocisk w stronę kursora, 125% obrażeń
+- Ciężki bełt (poziom 3): pocisk w stronę kursora, 115% obrażeń, osłabia na 5 s
+- Naciągnięcie (poziom 6): wszystkie obrażenia +25%
+- Salwa (poziom 10): kilka pocisków naraz, 92% obrażeń
+- Bełt z siecią (poziom 15): pocisk w stronę kursora, 150% obrażeń, zatrzymuje na 2 s
+- Bełt wybuchowy (poziom 20): pocisk w stronę kursora, 235% obrażeń, podpala na 2,4 s
+- Deszcz bełtów (poziom 26): spada na miejsce kursora, 270% obrażeń, spowalnia na 2,4 s
+- Salwa wokoło (poziom 32): pociski we wszystkie strony, 265% obrażeń
+Bierne: Pewny chwyt (mocniejsze umiejętności drzewka), Celownik (częstszy krytyk), Spokój (tańsze czary)  
+
+## Sztylety
+
+Łączenie: +35% obrażeń, gdy wróg stoi albo jest wolny albo jest słaby  
+- Ukłucie (poziom 1): mocny cios z bliska, 165% obrażeń
+- Podcięte ścięgna (poziom 3): mocny cios z bliska, 135% obrażeń, spowalnia na 5 s
+- Zniknięcie (poziom 6): wrogowie Cię nie widzą
+- Wachlarz noży (poziom 10): kilka pocisków naraz, 125% obrażeń
+- Krwawe ostrze (poziom 15): rani i oddaje Ci życie, 215% obrażeń
+- Skok z cienia (poziom 20): skok do kursora i cios wokół, 350% obrażeń, osłabia na 3 s
+- Taniec sztyletów (poziom 26): wszyscy wokół Ciebie, 340% obrażeń
+- Burza ostrzy (poziom 32): pociski we wszystkie strony, 390% obrażeń
+Bierne: Czuły punkt (częstszy krytyk), Zwinność (mocniejsze umiejętności drzewka), Cichy krok (tańsze czary)  
+
+## Kosa
+
+Łączenie: +35% obrażeń, gdy wróg jest słaby albo boi się  
+- Cięcie kosą (poziom 1): mocny cios z bliska, 125% obrażeń
+- Żniwo dusz (poziom 3): rani i oddaje Ci życie, 110% obrażeń
+- Cień śmierci (poziom 6): połowa otrzymywanych obrażeń
+- Szeroki pokos (poziom 10): wszyscy przed Tobą, 155% obrażeń
+- Szept grobu (poziom 15): trafia wroga przy kursorze, 110% obrażeń, osłabia na 5 s, straszy na 3 s
+- Skok kruka (poziom 20): skok do kursora i cios wokół, 235% obrażeń
+- Młocka (poziom 26): wszyscy wokół Ciebie, 235% obrażeń
+- Ostatnie żniwo (poziom 32): wszyscy wokół Ciebie, 320% obrażeń, osłabia na 4 s, straszy na 3 s
+Bierne: Ostra kosa (mocniejsze umiejętności drzewka), Głód dusz (trafiony czar oddaje manę), Długie życie (życie samo wraca)  
+
+## Kostur
+
+Łączenie: +35% obrażeń, gdy wróg stoi albo jest wolny albo jest słaby  
+- Pocisk kostura (poziom 1): pocisk w stronę kursora, 120% obrażeń
+- Uderzenie mocy (poziom 3): mocny cios z bliska, 120% obrażeń, zatrzymuje na 1 s
+- Krąg wędrowca (poziom 6): połowa otrzymywanych obrażeń
+- Tchnienie życia (poziom 10): od razu leczy
+- Wir mocy (poziom 15): wszyscy wokół Ciebie, 175% obrażeń, spowalnia na 2,4 s
+- Skupienie (poziom 20): mana wraca przez 10 s
+- Gwiezdny deszcz (poziom 26): spada na miejsce kursora, 275% obrażeń
+- Filar światła (poziom 32): wszyscy wokół Ciebie, 325% obrażeń, osłabia na 4 s
+Bierne: Moc kostura (mocniejsze umiejętności drzewka), Głębia many (więcej many), Spokój (mniej obrażeń od czarów)  
+
+## Maczuga
+
+Łączenie: +35% obrażeń, gdy wróg stoi albo jest wolny albo jest słaby  
+- Miażdżenie (poziom 1): mocny cios z bliska, 145% obrażeń
+- Ogłuszenie (poziom 3): mocny cios z bliska, 95% obrażeń, zatrzymuje na 2 s
+- Modlitwa (poziom 6): życie wraca przez 10 s
+- Zamach maczugą (poziom 10): wszyscy przed Tobą, 175% obrażeń
+- Rozbicie zbroi (poziom 15): mocny cios z bliska, 200% obrażeń, osłabia na 6 s
+- Skok niedźwiedzia (poziom 20): skok do kursora i cios wokół, 270% obrażeń, zatrzymuje na 0,8 s
+- Wstrząs (poziom 26): wszyscy wokół Ciebie, 265% obrażeń, spowalnia na 3 s
+- Trzask gromu (poziom 32): wszyscy wokół Ciebie, 355% obrażeń, zatrzymuje na 1,6 s
+Bierne: Ciężka ręka (mocniejsze umiejętności drzewka), Zdrowie (więcej życia), Twardy kark (mniej obrażeń od broni)  
+
+## Oszczepy
+
+Łączenie: +20% obrażeń, gdy wróg stoi albo jest wolny  
+- Rzut oszczepem (poziom 1): pocisk w stronę kursora, 138% obrażeń
+- Oszczep z hakiem (poziom 3): pocisk w stronę kursora, 108% obrażeń, spowalnia na 5,6 s
+- Bieg łowcy (poziom 6): wszystkie obrażenia +25%
+- Trzy oszczepy (poziom 10): kilka pocisków naraz, 105% obrażeń
+- Przygwożdżenie (poziom 15): pocisk w stronę kursora, 170% obrażeń, zatrzymuje na 1,8 s
+- Skok łowcy (poziom 20): skok do kursora i cios wokół, 270% obrażeń
+- Grad oszczepów (poziom 26): spada na miejsce kursora, 305% obrażeń
+- Wieniec oszczepów (poziom 32): pociski we wszystkie strony, 305% obrażeń
+Bierne: Silne ramię (mocniejsze umiejętności drzewka), Oko łowcy (częstszy krytyk), Wytrwałość (tańsze czary)  
+
+## Glewia
+
+Łączenie: +35% obrażeń, gdy wróg jest wolny albo jest słaby albo boi się  
+- Cięcie glewią (poziom 1): mocny cios z bliska, 120% obrażeń
+- Odrzucenie (poziom 3): mocny cios z bliska, 95% obrażeń, osłabia na 5 s
+- Postawa księżyca (poziom 6): połowa otrzymywanych obrażeń
+- Półksiężyc (poziom 10): wszyscy przed Tobą, 150% obrażeń
+- Rozkaz mistrza (poziom 15): wszystkie obrażenia +25%, straszy na 3 s
+- Skok smoka (poziom 20): skok do kursora i cios wokół, 230% obrażeń, podpala na 1,6 s
+- Taniec glewii (poziom 26): wszyscy wokół Ciebie, 232% obrażeń
+- Księżyc w pełni (poziom 32): pociski we wszystkie strony, 275% obrażeń, spowalnia na 3 s
+Bierne: Wprawa (mocniejsze umiejętności drzewka), Czujne oko (częstszy krytyk), Hart ducha (więcej życia)

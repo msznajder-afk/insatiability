@@ -11,7 +11,7 @@
 - **Goła A1200 bez karty z pamięcią fast nie wystarczy.**
 - **Pamięć fast: zalecane 8 MB, minimum 4 MB.** Przy 4 MB świat, zadania i miejsca są te same, tylko obraz bywa skromniejszy.
 - **Start z Workbencha:** przy 8 MB po prostu kliknij ikonę, zostaje ponad 1,5 MB zapasu. Przy 4 MB gra też działa, ale czasem zabraknie jakiegoś obrazka. Żeby oddać jej całą pamięć, przytrzymaj oba przyciski myszy przy włączaniu, wybierz Boot With No Startup-Sequence i wpisz `CD DH0:Insatiability`, a potem `Insatiability` (gdy gra jest w tej szufladzie na DH0).
-- Kickstart 3.1 albo 3.2. Na dysku ponad 300 MB na pełną wersję, a na małą kilkadziesiąt.
+- Kickstart 3.1 albo 3.2. Na dysku ok. 450 MB na pełną wersję, a na małą ok. 100 MB.
 - **Gra sama sprawdza szybkość Amigi** przy pierwszym uruchomieniu i dobiera efekty. Później zrobi to przycisk **DOPASUJ DO TEJ AMIGI** (Esc, GRAFIKA).
 - Liczby pochodzą z emulatora i z 8 MB fast. Na prawdziwej A1200 gra nie była jeszcze sprawdzana.
 
@@ -27,8 +27,8 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (305 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
-- **Insatiability-gra-mala.zip** (25 MB): ta sama gra bez tych utworów, grają same pętle krain
+- **Insatiability-gra.zip** (320 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra-mala.zip** (41 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
 
@@ -50,8 +50,13 @@ To wersja próbna. Działa w WinUAE 6 i w Amiberry. Na prawdziwej A1200 nie był
 
 ## Umiejętności
 
-Do wyboru jest 6 drzewek magii i 5 drzewek broni, razem 88 umiejętności. Zaczynasz z jednym drzewkiem magii i jednym broni, a na poziomach 20, 40, 60, 80 i 100 dobierasz po jednym dowolnym. Drzewka łączą się: na przykład miecz bije o 35% mocniej wroga, którego spowolnił lód. Pełny spis z liczbami: **[UMIEJETNOSCI.md](UMIEJETNOSCI.md)**.
+Do wyboru jest 7 drzewek magii i 13 drzewek broni, razem 160 umiejętności. Zaczynasz z jednym drzewkiem magii i jednym broni, a na poziomach 20, 40, 60, 80 i 100 dobierasz po jednym dowolnym. Drzewka łączą się: na przykład miecz bije o 35% mocniej wroga, którego spowolnił lód. Pełny spis z liczbami: **[UMIEJETNOSCI.md](UMIEJETNOSCI.md)**.
 
+Bronie: miecz, topór, halabarda, łuk, różdżka, włócznia, kusza, sztylety, kosa, kostur, maczuga, oszczepy i glewia. Każda ma własne drzewko, 11 stopni z osobnym obrazkiem i swoje unikaty, a używać jej może każda klasa.
+
+Magia: ogień, lód, błyskawice, powietrze, ziemia, theter i ether. Każdy żywioł ma swoje wybuchy, fale uderzeniowe i dźwięki.
+
+![Rój ognia, fala mrozu, lodowe meteory, piorun, burza i wichura](obrazki/czary.png)
 ![Okno drzewek i wzmocnione ciosy z pomarańczowymi liczbami](obrazki/drzewka.png)
 
 ## Poziomy trudności
@@ -83,11 +88,12 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 44 z 44 zestawów przeszły (wersja 0.15).
+- Testy poprawności: 44 z 44 zestawów przeszły (wersja 0.16).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
+![Zadania z humorem: druidzi warzą napój mocy, kłótnia kapłanów, rybak Bogdan i złota rybka](obrazki/druidzi.png)
 ![Nowe miejsca w 0.14: Atlantyda, podziemne jezioro, Sahara, goryli las, krąg druidów, lodowiec w Alpach, Dolina Królów, martwy las](obrazki/nowe-miejsca.png)
-![143 obrazki sprzętu: każdy rodzaj zmienia się co 10 poziomów](obrazki/stopnie.png)
+![231 obrazków sprzętu: każdy rodzaj zmienia się co 10 poziomów](obrazki/stopnie.png)
 ![Kanion Szaryn, Delta Nilu i Prastara Puszcza](obrazki/miejsca.png)
 ![Skaliste góry](obrazki/gory.png)
 ![Zamek Drakuli: hrabia i ogród z fontanną krwi](obrazki/zamek.png)
