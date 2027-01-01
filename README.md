@@ -88,8 +88,8 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Wersja 0.20, ta sama kolejność: 50 MHz 24,8 / 25,1 / 25,1 / 24,9 / 24,4 / 25,0; 28 MHz 17,1 / 18,8 / 24,8 / 20,0 / 20,6 / 18,5; 28 MHz z paskiem 23,4 / 24,9 / 25,0 / 20,6 / 22,5 / 20,8.
-- Testy poprawności: 52 z 52 zestawów przeszły (wersja 0.20.1).
+- Wersja 0.20.2, ta sama kolejność: 50 MHz 24,9 / 25,1 / 25,1 / 24,9 / 24,4 / 25,0; 28 MHz 16,9 / 18,6 / 24,9 / 19,4 / 20,2 / 18,1; 28 MHz z paskiem 23,3 / 24,8 / 25,0 / 20,3 / 22,2 / 20,3.
+- Testy poprawności: 52 z 52 zestawów przeszły (wersja 0.20.2).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
 [![Film otwierający grę: kliknij, żeby pobrać całość z dźwiękiem](obrazki/wstep.gif)](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)
