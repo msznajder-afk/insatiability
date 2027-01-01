@@ -1,0 +1,54 @@
+# Insatiability: Tales of the Silk Road
+
+**[Polska wersja opisu: README.md](README.md)**
+
+An isometric action RPG with caravans for the Amiga 1200 (AGA). It also runs on a PC in the WinUAE emulator. Since version 0.21 the whole game speaks English: menus, items, 10,000 quests, books, the 90-chapter story and the films.
+
+It comes in seven languages: English, German, Italian, Spanish, Portuguese, French and Polish.
+
+*For the Nienasycenie guild of the Eldorado server.*
+
+![Title screen](obrazki/tytul.png)
+
+## Requirements
+
+| | Hardware | How it runs |
+|---|---|---|
+| **Minimum** | A1200, 68020 14 MHz, 2 MB chip + 4 MB fast, hard disk | It starts, but it is slow: about 9-15 fps on the move, some pictures simpler |
+| **Reasonable** | A1200, 68030 28 MHz, 2 MB chip + 8 MB fast, hard disk | Smooth: 21-25 fps with the BOTTOM BAR option |
+| **Recommended** | A1200, 68030 50 MHz, 2 MB chip + 8 MB fast, hard disk | Full speed: about 25 fps with all effects |
+
+- A bare A1200 without fast memory is not enough.
+- Kickstart 3.1 or 3.2. About 500 MB on disk for the full version, 120 MB for the small one.
+- The numbers come from accurate emulation. The game has not been tested on a real A1200 yet.
+
+## Download
+
+Everything is under [Releases](../../releases/latest):
+
+- **Insatiability-gra.zip**: the full version with the music of 44 peoples, 120 chillout tunes and 12 gloomy ones for the dungeons
+- **Insatiability-gra-mala.zip**: the same game without that music, only the regional loops play
+
+## Running it on Windows
+
+You need [WinUAE](https://www.winuae.net) and your own Kickstart 3.1 or 3.2 for the A1200. Kickstart is copyrighted, so it is not in the package.
+
+1. Unpack the zip and double-click `INSTALUJ.bat` (the installer).
+2. When it asks for the ROM, drag your Kickstart file onto the window and press Enter.
+3. Start the game with the icon on your desktop.
+4. **Language:** on the title screen press the left or right arrow, or click the language name in the corner. Later: Esc, JEZYK - LANGUAGE.
+
+Installing over an older version keeps your saves. Instructions for a real Amiga and the list of keys are in `MANUAL.txt` inside the package.
+
+## What is in the game
+
+- Europe, Asia and North Africa in one world without loading screens, walked on foot, ridden or crossed with a caravan
+- A trade model with 16 goods, shortages, fairs and bandits who can smell a full saddlebag
+- 44 peoples, each with its own music, city walls and townsfolk, and 44 unique monsters from their legends
+- 7 schools of magic and 13 weapon trees that combine with each other
+- 475 dungeons, 17 one-of-a-kind places, herbs, ores, gems, crafting, books and a bank
+- The story "Ash and Silk": 90 chapters, three acts, three endings, and side quests in which a donkey may turn out to be an archmage
+
+![The bookseller, maps of the lands and the banker](obrazki/ksiegi20.png)
+
+![The same herbal in English, German, Italian, Spanish, Portuguese and French](obrazki/jezyki21.png)

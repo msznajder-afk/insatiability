@@ -1,5 +1,9 @@
 # Insatiability: Tales of the Silk Road
 
+**[English description: README.en.md](README.en.md)**
+
+**Siedem języków / seven languages:** polski, English, Deutsch, italiano, español, português, français. Wybór jest na ekranie tytułowym: strzałki w lewo i w prawo albo klik w nazwę języka.
+
 # WYMAGANIA
 
 | | SPRZĘT | JAK DZIAŁA |
@@ -27,8 +31,8 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (325 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
-- **Insatiability-gra-mala.zip** (46 MB): ta sama gra bez tych utworów, grają same pętle krain
+- **Insatiability-gra.zip** (322 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra-mala.zip** (49 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
 
@@ -42,7 +46,7 @@ Masz starszą wersję? Uruchom nowy `INSTALUJ.bat` w to samo miejsce, a zapisy z
 
 Widzisz tylko napis `1>`? Wpisz `Insatiability` i naciśnij Enter. Jeśli Amiga nie zna polecenia, w ustawieniach dysku (Path) wskaż sam katalog `Gra`.
 
-Instrukcja dla prawdziwej Amigi i opis sterowania są w paczce (`INSTRUKCJA.txt`). Nowej postaci gra sama proponuje samouczek. Menu jest pod Esc.
+Instrukcja dla prawdziwej Amigi i opis sterowania są w paczce (`INSTRUKCJA.txt`, a obok w pozostałych sześciu językach). Nowej postaci gra sama proponuje samouczek. Menu jest pod Esc.
 
 Słabsza Amiga? W menu Esc, GRAFIKA kliknij DOPASUJ DO TEJ AMIGI albo sam wybierz ZESTAW EFEKTÓW: SZYBKI. Na 68030 50 MHz gra trzyma ok. 25 klatek na sekundę, a na 28 MHz zbliża się do tego po włączeniu opcji PASEK NA DOLE (zmierzone w emulatorze).
 
@@ -88,15 +92,16 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Wersja 0.20.2, ta sama kolejność: 50 MHz 24,9 / 25,1 / 25,1 / 24,9 / 24,4 / 25,0; 28 MHz 16,9 / 18,6 / 24,9 / 19,4 / 20,2 / 18,1; 28 MHz z paskiem 23,3 / 24,8 / 25,0 / 20,3 / 22,2 / 20,3.
-- Testy poprawności: 52 z 52 zestawów przeszły (wersja 0.20.2).
+- Wersja 0.21, ta sama kolejność: 50 MHz 24,8 / 25,1 / 25,1 / 24,9 / 24,4 / 25,0; 28 MHz 17,0 / 18,7 / 24,8 / 19,6 / 20,2 / 18,1; 28 MHz z paskiem 23,3 / 24,8 / 25,0 / 20,3 / 22,2 / 20,2.
+- Testy poprawności: 54 z 54 zestawów przeszły (wersja 0.21), w tym jeden sprawdza po kolei każde z 10 000 zadań.
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
 [![Film otwierający grę: kliknij, żeby pobrać całość z dźwiękiem](obrazki/wstep.gif)](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)
 
 **[Pobierz film otwierający](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)** (MP4, 22 MB, 67 sekund, z dźwiękiem). To ten sam obraz i dźwięk, które gra odtwarza na Amidze. Od wersji 0.20.2 krzyki i tłum to prawdziwe nagrania CC0 z [freesound.org](https://freesound.org): craigsmith, ShangusBurger, stuxer, joseppujol, marc3122, Archeos, scorpion67890, qubodup, Sebasteks, oldedgar i unfa. Dziękujemy!
 
-![Nowe w 0.20: film otwierający, bitwa o Samarkandę i ostatni dukat](obrazki/film20.png)
+![Nowe w 0.21: ten sam zielnik po angielsku, niemiecku, włosku, hiszpańsku, portugalsku i francusku](obrazki/jezyki21.png)
+![Film otwierający, bitwa o Samarkandę i ostatni dukat](obrazki/film20.png)
 ![Nowe w 0.20: kuźnia Dobrogosta, osioł arcymag, wóz z prochem, niewidomy malarz, maszyna brata Klemensa, szuflada Stwórcy](obrazki/zadania20.png)
 ![Nowe w 0.20: księgarz, mapy krain, czarna mapa i bankier](obrazki/ksiegi20.png)
 ![Nowe w 0.19.1: kompas z bieżącym zadaniem, kronika z listą kroków i nagrodą, sprzedaż całej strony torby](obrazki/kompas191.png)
