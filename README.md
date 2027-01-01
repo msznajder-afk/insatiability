@@ -88,7 +88,7 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 44 z 44 zestawów przeszły (wersja 0.16).
+- Testy poprawności: 44 z 44 zestawów przeszły (wersja 0.16.1).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
 ![Zadania z humorem: druidzi warzą napój mocy, kłótnia kapłanów, rybak Bogdan i złota rybka](obrazki/druidzi.png)
