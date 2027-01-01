@@ -88,9 +88,10 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 46 z 46 zestawów przeszło (wersja 0.18).
+- Testy poprawności: 48 z 48 zestawów przeszło (wersja 0.19).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
+![Nowe w 0.19: cała fabuła w trzech aktach, godło gildii, Mammon, imiona i zawody mieszkańców](obrazki/fabula19.png)
 ![Nowe w 0.18: fabuła, akt I: napisy na niebie, rozmowa z wyborem, dżin, ptak Simurg, kronika z kartami gildii, zasadzka](obrazki/fabula18.png)
 ![Nowe w 0.17: Barnaba i śmiejące się zioła, Gertruda ćma, wybuchający borowik, ogr Grog, smok w szlafroku i Halina, wrota z zagadką](obrazki/zadania17.png)
 ![Zadania z humorem: druidzi warzą napój mocy, kłótnia kapłanów, rybak Bogdan i złota rybka](obrazki/druidzi.png)
