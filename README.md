@@ -94,7 +94,7 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 
 [![Film otwierający grę: kliknij, żeby pobrać całość z dźwiękiem](obrazki/wstep.gif)](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)
 
-**[Pobierz film otwierający](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)** (MP4, 17 MB, 67 sekund, z dźwiękiem). To ten sam obraz i dźwięk, które gra odtwarza na Amidze.
+**[Pobierz film otwierający](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)** (MP4, 22 MB, 67 sekund, z dźwiękiem). To ten sam obraz i dźwięk, które gra odtwarza na Amidze. Od wersji 0.20.2 krzyki i tłum to prawdziwe nagrania CC0 z [freesound.org](https://freesound.org): craigsmith, ShangusBurger, stuxer, joseppujol, marc3122, Archeos, scorpion67890, qubodup, Sebasteks, oldedgar i unfa. Dziękujemy!
 
 ![Nowe w 0.20: film otwierający, bitwa o Samarkandę i ostatni dukat](obrazki/film20.png)
 ![Nowe w 0.20: kuźnia Dobrogosta, osioł arcymag, wóz z prochem, niewidomy malarz, maszyna brata Klemensa, szuflada Stwórcy](obrazki/zadania20.png)
