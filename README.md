@@ -92,9 +92,9 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 - Testy poprawności: 52 z 52 zestawów przeszły (wersja 0.20).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
-[![Film otwierający grę: kliknij, żeby obejrzeć całość z dźwiękiem](obrazki/wstep.gif)](https://github.com/msznajder-afk/insatiability/blob/main/film/wstep.mp4)
+[![Film otwierający grę: kliknij, żeby pobrać całość z dźwiękiem](obrazki/wstep.gif)](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)
 
-**[Obejrzyj film otwierający](https://github.com/msznajder-afk/insatiability/blob/main/film/wstep.mp4)** (67 sekund, z dźwiękiem). To ten sam obraz i dźwięk, które gra odtwarza na Amidze.
+**[Pobierz film otwierający](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)** (MP4, 17 MB, 67 sekund, z dźwiękiem). To ten sam obraz i dźwięk, które gra odtwarza na Amidze.
 
 ![Nowe w 0.20: film otwierający, bitwa o Samarkandę i ostatni dukat](obrazki/film20.png)
 ![Nowe w 0.20: kuźnia Dobrogosta, osioł arcymag, wóz z prochem, niewidomy malarz, maszyna brata Klemensa, szuflada Stwórcy](obrazki/zadania20.png)
