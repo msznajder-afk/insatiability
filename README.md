@@ -11,7 +11,7 @@
 - **Goła A1200 bez karty z pamięcią fast nie wystarczy.**
 - **Pamięć fast: zalecane 8 MB, minimum 4 MB.** Przy 4 MB świat, zadania i miejsca są te same, tylko obraz bywa skromniejszy.
 - **Start z Workbencha:** przy 8 MB po prostu kliknij ikonę, zostaje ponad 1,5 MB zapasu. Przy 4 MB gra też działa, ale czasem zabraknie jakiegoś obrazka. Żeby oddać jej całą pamięć, przytrzymaj oba przyciski myszy przy włączaniu, wybierz Boot With No Startup-Sequence i wpisz `CD DH0:Insatiability`, a potem `Insatiability` (gdy gra jest w tej szufladzie na DH0).
-- Kickstart 3.1 albo 3.2. Na dysku ok. 450 MB na pełną wersję, a na małą ok. 100 MB.
+- Kickstart 3.1 albo 3.2. Na dysku ok. 500 MB na pełną wersję, a na małą ok. 120 MB.
 - **Gra sama sprawdza szybkość Amigi** przy pierwszym uruchomieniu i dobiera efekty. Później zrobi to przycisk **DOPASUJ DO TEJ AMIGI** (Esc, GRAFIKA).
 - Liczby pochodzą z emulatora i z 8 MB fast. Na prawdziwej A1200 gra nie była jeszcze sprawdzana.
 
@@ -27,8 +27,8 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (320 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
-- **Insatiability-gra-mala.zip** (41 MB): ta sama gra bez tych utworów, grają same pętle krain
+- **Insatiability-gra.zip** (326 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra-mala.zip** (47 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
 
@@ -88,9 +88,13 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 | 68020 14 MHz, PASEK NA DOLE | **11,5** | **15,1** | **22,1** | **10,7** | **12,3** | **8,8** |
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
-- Testy poprawności: 48 z 48 zestawów przeszło (wersja 0.19.1).
+- Wersja 0.20, ta sama kolejność: 50 MHz 24,8 / 25,1 / 25,1 / 24,9 / 24,4 / 25,0; 28 MHz 17,1 / 18,8 / 24,8 / 20,0 / 20,6 / 18,5; 28 MHz z paskiem 23,4 / 24,9 / 25,0 / 20,6 / 22,5 / 20,8.
+- Testy poprawności: 52 z 52 zestawów przeszły (wersja 0.20).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
+![Nowe w 0.20: film otwierający, bitwa o Samarkandę i ostatni dukat](obrazki/film20.png)
+![Nowe w 0.20: kuźnia Dobrogosta, osioł arcymag, wóz z prochem, niewidomy malarz, maszyna brata Klemensa, szuflada Stwórcy](obrazki/zadania20.png)
+![Nowe w 0.20: księgarz, mapy krain, czarna mapa i bankier](obrazki/ksiegi20.png)
 ![Nowe w 0.19.1: kompas z bieżącym zadaniem, kronika z listą kroków i nagrodą, sprzedaż całej strony torby](obrazki/kompas191.png)
 ![Nowe w 0.19: cała fabuła w trzech aktach, godło gildii, Mammon, imiona i zawody mieszkańców](obrazki/fabula19.png)
 ![Nowe w 0.18: fabuła, akt I: napisy na niebie, rozmowa z wyborem, dżin, ptak Simurg, kronika z kartami gildii, zasadzka](obrazki/fabula18.png)
