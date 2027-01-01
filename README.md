@@ -27,8 +27,8 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (326 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
-- **Insatiability-gra-mala.zip** (47 MB): ta sama gra bez tych utworów, grają same pętle krain
+- **Insatiability-gra.zip** (325 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra-mala.zip** (46 MB): ta sama gra bez tych utworów, grają same pętle krain
 
 ## Jak uruchomić na Windowsie
 
@@ -89,7 +89,7 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
 - Wersja 0.20, ta sama kolejność: 50 MHz 24,8 / 25,1 / 25,1 / 24,9 / 24,4 / 25,0; 28 MHz 17,1 / 18,8 / 24,8 / 20,0 / 20,6 / 18,5; 28 MHz z paskiem 23,4 / 24,9 / 25,0 / 20,6 / 22,5 / 20,8.
-- Testy poprawności: 52 z 52 zestawów przeszły (wersja 0.20).
+- Testy poprawności: 52 z 52 zestawów przeszły (wersja 0.20.1).
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
 [![Film otwierający grę: kliknij, żeby pobrać całość z dźwiękiem](obrazki/wstep.gif)](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)
