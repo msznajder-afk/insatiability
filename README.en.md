@@ -77,6 +77,8 @@ Installing over an older version keeps your saves. Instructions for a real Amiga
 - 475 dungeons, 17 one-of-a-kind places, herbs, ores, gems, crafting, books and a bank
 - The story "Ash and Silk": 90 chapters, three acts, three endings, and side quests in which a donkey may turn out to be an archmage
 
+![New in 0.21.5: six more puzzles at the sealed gates: rings, a cipher, a bridge and a torch, scales, stones and stars](obrazki/lamiglowki215.png)
+
 ![The bookseller, maps of the lands and the banker](obrazki/ksiegi20.png)
 
 ![The same herbal in English, German, Italian, Spanish, Portuguese and French](obrazki/jezyki21.png)
