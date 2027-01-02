@@ -19,6 +19,24 @@
 - **Gra sama sprawdza szybkość Amigi** przy pierwszym uruchomieniu i dobiera efekty. Później zrobi to przycisk **DOPASUJ DO TEJ AMIGI** (Esc, GRAFIKA).
 - Liczby pochodzą z emulatora i z 8 MB fast. Na prawdziwej A1200 gra nie była jeszcze sprawdzana.
 
+## Która Amiga, jaka konfiguracja
+
+Wszędzie potrzebny jest dysk twardy. **Zalecana** = gra się wygodnie, **full experience** = najwięcej, co gra daje na tym modelu.
+
+| Model | Obraz | Zalecana | Full experience | Kickstart | Sprawdzone |
+|---|---|---|---|---|---|
+| **A1200** | AGA, 256 kolorów | 68030 28 MHz, 8 MB fast | 68030 50 MHz, 8 MB fast | 3.1 lub 3.2 | w emulatorze |
+| **A4000** | AGA, 256 kolorów | 68030, 8 MB fast | 68040, 8 MB fast lub więcej | 3.1 lub 3.2 | jeszcze nie |
+| **CD32** | AGA, 256 kolorów | rozszerzenie z 68030, 8 MB fast i dyskiem | to samo z 68030 50 MHz | 3.1 | jeszcze nie |
+| **A500, A500+, A2000, CDTV** | OCS lub ECS, 64 kolory | 68020 14 MHz, 2 MB chip, 4 MB fast | 68030 50 MHz, 2 MB chip, 8 MB fast | 1.3+ | w emulatorze z 68020 |
+| **A600** | ECS, 64 kolory | 68020 14 MHz, 2 MB chip, 4 MB fast | 68030 50 MHz, 2 MB chip, 8 MB fast | 2.05+ | układy ECS w emulatorze |
+| **A3000** | ECS, 64 kolory | fabryczny 68030, 2 MB chip, 4 MB fast | 68030 50 MHz, 2 MB chip, 8 MB fast | 2.04+ | jeszcze nie |
+| **A1000** | OCS, 64 kolory | 68020, 1 MB chip po przeróbce, 4 MB fast | nie polecamy | 1.3 z dyskietki | tylko krótka próba z 512 KB chip |
+
+- Modele AGA mają zawsze 2 MB chip. W A500, A2000 i CDTV 2 MB chip wymaga przeróbki, z 1 MB gra też działa.
+- Muzyka ludów, chillout i muzyka podziemi są tylko w pełnej paczce dla AGA.
+- Tam, gdzie jest "jeszcze nie", i przy 68030 na układach OCS i ECS, konfiguracja to szacunek.
+
 ## Amiga 500, 600 i CDTV (wersja próbna)
 
 Od 0.21.3 jest osobna paczka bez AGA, **Insatiability-ECS.zip**: ta sama gra w 64 kolorach, z filmami i w siedmiu językach.
@@ -40,9 +58,9 @@ Izometryczny action-RPG z karawanami na Amigę 1200 (AGA, 68030, 2 MB chip + 8 M
 
 Pliki są w zakładce [Releases](../../releases/latest):
 
-- **Insatiability-gra.zip** (322 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
-- **Insatiability-gra-mala.zip** (49 MB): ta sama gra bez tych utworów, grają same pętle krain
-- **Insatiability-ECS.zip** (41 MB): próbna wersja na Amigę 500, 600 i CDTV z kartą 68020
+- **Insatiability-gra.zip** (324 MB): pełna wersja z muzyką 44 ludów, 120 utworami chillout i 12 ponurymi do podziemi
+- **Insatiability-gra-mala.zip** (51 MB): ta sama gra bez tych utworów, grają same pętle krain
+- **Insatiability-ECS.zip** (42 MB): próbna wersja na Amigę 500, 600 i CDTV z kartą 68020
 
 ## Jak uruchomić na Windowsie
 
@@ -103,7 +121,7 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
 - Wersja 0.21, ta sama kolejność: 50 MHz 24,8 / 25,1 / 25,1 / 24,9 / 24,4 / 25,0; 28 MHz 17,0 / 18,7 / 24,8 / 19,6 / 20,2 / 18,1; 28 MHz z paskiem 23,3 / 24,8 / 25,0 / 20,3 / 22,2 / 20,2.
-- Testy poprawności: 54 z 54 zestawów przeszły (wersja 0.21.3), w tym jeden sprawdza po kolei każde z 10 000 zadań.
+- Testy poprawności: 54 z 54 zestawów przeszły (wersja 0.21.4), w tym jeden sprawdza po kolei każde z 10 000 zadań.
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
 [![Film otwierający grę: kliknij, żeby pobrać całość z dźwiękiem](obrazki/wstep.gif)](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)

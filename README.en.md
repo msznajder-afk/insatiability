@@ -22,6 +22,24 @@ It comes in seven languages: English, German, Italian, Spanish, Portuguese, Fren
 - Kickstart 3.1 or 3.2. About 500 MB on disk for the full version, 120 MB for the small one.
 - The numbers come from accurate emulation. The game has not been tested on a real A1200 yet.
 
+### Which Amiga, which configuration
+
+Every model needs a hard disk. **Recommended** = comfortable to play, **full experience** = the most the game offers on that model.
+
+| Model | Picture | Recommended | Full experience | Kickstart | Tested |
+|---|---|---|---|---|---|
+| **A1200** | AGA, 256 colours | 68030 28 MHz, 8 MB fast | 68030 50 MHz, 8 MB fast | 3.1 or 3.2 | in an emulator |
+| **A4000** | AGA, 256 colours | 68030, 8 MB fast | 68040, 8 MB fast or more | 3.1 or 3.2 | not yet |
+| **CD32** | AGA, 256 colours | expansion with a 68030, 8 MB fast and a disk | the same with a 68030 at 50 MHz | 3.1 | not yet |
+| **A500, A500+, A2000, CDTV** | OCS or ECS, 64 colours | 68020 14 MHz, 2 MB chip, 4 MB fast | 68030 50 MHz, 2 MB chip, 8 MB fast | 1.3+ | in an emulator with a 68020 |
+| **A600** | ECS, 64 colours | 68020 14 MHz, 2 MB chip, 4 MB fast | 68030 50 MHz, 2 MB chip, 8 MB fast | 2.05+ | ECS chipset in an emulator |
+| **A3000** | ECS, 64 colours | its own 68030, 2 MB chip, 4 MB fast | 68030 50 MHz, 2 MB chip, 8 MB fast | 2.04+ | not yet |
+| **A1000** | OCS, 64 colours | 68020, 1 MB chip after modification, 4 MB fast | not recommended | 1.3 from floppy | only a short trial with 512 KB chip |
+
+- AGA models always have 2 MB of chip memory. The A500, A2000 and CDTV need a modification for 2 MB; 1 MB works too.
+- The folk music, the chillout and the dungeon music are only in the full AGA package.
+- "Not yet", and a 68030 with OCS or ECS, means the configuration is an estimate.
+
 ### Amiga 500, 600 and CDTV (trial version)
 
 Since 0.21.3 there is a separate package without AGA, **Insatiability-ECS.zip**: the same game in 64 colours, with the films and all seven languages.
