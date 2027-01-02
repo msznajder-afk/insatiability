@@ -22,12 +22,22 @@ It comes in seven languages: English, German, Italian, Spanish, Portuguese, Fren
 - Kickstart 3.1 or 3.2. About 500 MB on disk for the full version, 120 MB for the small one.
 - The numbers come from accurate emulation. The game has not been tested on a real A1200 yet.
 
+### Amiga 500, 600 and CDTV (trial version)
+
+Since 0.21.3 there is a separate package without AGA, **Insatiability-ECS.zip**: the same game in 64 colours, with the films and all seven languages.
+
+- **You need** a card with a 68020 or faster, 4 MB of fast memory, a hard disk (about 120 MB) and Kickstart 1.3 or newer.
+- **Chip memory:** 2 MB recommended. 1 MB works too, but leaves little memory free.
+- **Speed on a 68020 at 14 MHz:** about 9-10 fps when marching and fighting, 18 when standing still.
+- **Tested only in an emulator.** If you own such an Amiga, please tell us how it went.
+
 ## Download
 
 Everything is under [Releases](../../releases/latest):
 
 - **Insatiability-gra.zip**: the full version with the music of 44 peoples, 120 chillout tunes and 12 gloomy ones for the dungeons
 - **Insatiability-gra-mala.zip**: the same game without that music, only the regional loops play
+- **Insatiability-ECS.zip**: the trial version for the Amiga 500, 600 and CDTV with a 68020 card
 
 ## Running it on Windows
 
