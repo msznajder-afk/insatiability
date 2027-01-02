@@ -121,14 +121,18 @@ Klatki na sekundę w wersji 0.9 (górny limit gry to 25):
 
 - Każdy procesor miał 2 MB chip i 8 MB fast. Pomiary pochodzą z dokładnej emulacji, nie z prawdziwej A1200.
 - Wersja 0.21, ta sama kolejność: 50 MHz 24,8 / 25,1 / 25,1 / 24,9 / 24,4 / 25,0; 28 MHz 17,0 / 18,7 / 24,8 / 19,6 / 20,2 / 18,1; 28 MHz z paskiem 23,3 / 24,8 / 25,0 / 20,3 / 22,2 / 20,2.
-- Testy poprawności: 54 z 54 zestawów przeszły (wersja 0.21.5), w tym jeden sprawdza po kolei każde z 10 000 zadań.
+- Testy poprawności: 56 z 56 zestawów przeszło (wersja 0.22), w tym jeden sprawdza po kolei każde z 10 000 zadań.
 - Wszystkie 735 pomiarów, także sztuczek, które nic nie dały: **[TESTY.md](TESTY.md)**.
 
 [![Film otwierający grę: kliknij, żeby pobrać całość z dźwiękiem](obrazki/wstep.gif)](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)
 
 **[Pobierz film otwierający](https://github.com/msznajder-afk/insatiability/raw/main/film/wstep.mp4)** (MP4, 22 MB, 67 sekund, z dźwiękiem). To ten sam obraz i dźwięk, które gra odtwarza na Amidze. Od wersji 0.20.2 krzyki i tłum to prawdziwe nagrania CC0 z [freesound.org](https://freesound.org): craigsmith, ShangusBurger, stuxer, joseppujol, marc3122, Archeos, scorpion67890, qubodup, Sebasteks, oldedgar i unfa. Dziękujemy!
 
-![Nowe w 0.21.5: sześć nowych łamigłówek przy zapieczętowanych wrotach: krążki, szyfr, most i pochodnia, szale, kamienie i gwiazdy](obrazki/lamiglowki215.png)
+![Nowe w 0.22: szulernia, czyli kości, karty TRZY SZEREGI oraz szachy ŚWIT I ZMIERZCH z pojedynkami na arenie](obrazki/szulernia22.png)
+
+**Szulernia (od 0.22):** mieszkańcy miast zagrają z tobą w kości, karty i szachy, o honor albo o złoto. Karty do talii zdobywa się za zadania, a dwunastu mistrzów kart siedzi od Tbilisi, przez Londyn, aż po Kair. Każdy pokonany mówi, gdzie szukać następnego.
+
+![Sześć nowych łamigłówek przy zapieczętowanych wrotach: krążki, szyfr, most i pochodnia, szale, kamienie i gwiazdy](obrazki/lamiglowki215.png)
 ![Nowe w 0.21: ten sam zielnik po angielsku, niemiecku, włosku, hiszpańsku, portugalsku i francusku](obrazki/jezyki21.png)
 ![Film otwierający, bitwa o Samarkandę i ostatni dukat](obrazki/film20.png)
 ![Nowe w 0.20: kuźnia Dobrogosta, osioł arcymag, wóz z prochem, niewidomy malarz, maszyna brata Klemensa, szuflada Stwórcy](obrazki/zadania20.png)

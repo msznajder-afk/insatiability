@@ -77,7 +77,11 @@ Installing over an older version keeps your saves. Instructions for a real Amiga
 - 475 dungeons, 17 one-of-a-kind places, herbs, ores, gems, crafting, books and a bank
 - The story "Ash and Silk": 90 chapters, three acts, three endings, and side quests in which a donkey may turn out to be an archmage
 
-![New in 0.21.5: six more puzzles at the sealed gates: rings, a cipher, a bridge and a torch, scales, stones and stars](obrazki/lamiglowki215.png)
+![New in 0.22: the gambling table with dice, the THREE RANKS card game and the DAWN AND DUSK chess with arena duels](obrazki/szulernia22.png)
+
+**The gambling table (since 0.22):** townsfolk will play dice, cards and chess with you, for honour or for gold. You earn cards for your deck by doing quests, and twelve card masters wait from Tbilisi through London to Cairo. Each one you beat tells you where to find the next.
+
+![Six more puzzles at the sealed gates: rings, a cipher, a bridge and a torch, scales, stones and stars](obrazki/lamiglowki215.png)
 
 ![The bookseller, maps of the lands and the banker](obrazki/ksiegi20.png)
 
